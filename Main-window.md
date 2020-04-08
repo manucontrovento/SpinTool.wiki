@@ -37,7 +37,7 @@ This is the main window of SuperBoucle
 
 ## Clip details
 
-https://github.com/manucontrovento/superboucle/blob/master/docs/img/SB_clip_details.png
+![SB clip details](https://github.com/manucontrovento/superboucle/blob/master/docs/img/SB_clip_details.png)
 
 This Clip Details Panel is shown when selecting a clip (usually when you click on “Edit” on the clip you want to edit, but you could also activate an option to see clip details when it's triggered by MIDI device).
 
