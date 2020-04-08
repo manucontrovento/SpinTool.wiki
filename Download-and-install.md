@@ -21,18 +21,23 @@ Recommended:
 ## Installation
 
 Install Jack server: 
+
 * **sudo aptitude install jackd2 qjackctl**
 
-Install midi bridge (optional) : 
+Install midi bridge (optional):
+ 
 **sudo aptitude install a2jmidid**
 
-Install python modules : 
+Install python modules: 
+
 **sudo aptitude install python3 python3-pip python3-cffi python3-numpy python3-pyqt5**
+
 **sudo pip3 install PySoundFile**
 
 Download SuperBoucle and extract it to your preferred directory. 
 
 ## Running
 
-Start Jack audio server and then run SuperBoucle.sh script from SuperBoucle directory :
+Start Jack audio server and then run SuperBoucle.sh script from SuperBoucle directory:
+
 **./SuperBoucle.sh**
