@@ -100,7 +100,7 @@ From Preference windows anyway you could switch to another setting, which has AM
 
 ## Add clip
 
-https://github.com/manucontrovento/superboucle/blob/master/docs/img/SB_add_clip.png
+![SB  add clip]( https://github.com/manucontrovento/superboucle/blob/master/docs/img/SB_add_clip.png)
 
 **LOAD NEW FILE**: To open the file search dialog.
 
