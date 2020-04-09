@@ -93,7 +93,7 @@ CLIP IS **GREEN**: Clip is playing. **GREEN BLINKING**: Clip is stopped and is t
 CLIP IS **AMBER**: Clip is recording. **AMBER BLINKING**: Clip is triggered to record.
 
 
-From Preference windows anyway you could switch to another setting, which has AMBER for clips not playing and RED for recording clips (as you see in there images).
+_From Preference windows anyway you could switch to another setting, which has **AMBER** for clips not playing and **RED** for recording clips (as you see in there images)._
 
 
 ***
