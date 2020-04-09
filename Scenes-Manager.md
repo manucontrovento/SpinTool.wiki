@@ -1,8 +1,8 @@
-Scenes Manager
+# Scenes Manager
 
 ![SB Scenes manager](https://github.com/manucontrovento/superboucle/blob/master/docs/img/SB_Scenes_manager.png)
 
-Open it via Menu/View/Scene Manager. Here you can create specific scenes and arrangements for the song.
+Open it via _Menu → View → Scene Manager_. Here you can create specific scenes and arrangements for the song.
 
 * Double left click on a scene with the mouse to trigger it.
 
