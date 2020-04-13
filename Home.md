@@ -7,6 +7,7 @@ _updated to version 20.04.07_
 
 ***
 
-SpinTool was was born as a fork of SuperBoucle
+SpinTool was was born as a fork of SuperBoucle, which is originally developed by Vampouille
+
 
 ![SuperBoucle](https://github.com/manucontrovento/SpinTool/blob/master/spintool/icons/logo_sb.png)
