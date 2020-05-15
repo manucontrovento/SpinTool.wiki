@@ -2,7 +2,7 @@
 
 **_Open source live performance tool_**
 
-_updated to version 20.04.26_
+_updated to version 20.05.16_
 
 
 ***
