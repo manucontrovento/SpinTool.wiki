@@ -2,7 +2,8 @@
 
 **_Open source live performance tool_**
 
-_updated to version 20.07.25_
+_As soon as possible I'll update Wiki to version 20.07.25, which has really many changes and news!_
+_Meanwhile you can access the new User Manual from Info menu and press H for the Online help when mouse pointer is over something_
 
 
 ***
