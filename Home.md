@@ -2,7 +2,7 @@
 
 **_Open source live performance tool_**
 
-_Updated to version 20.07.25, which has really many changes and news!_
+_Updated to version 20.07.25_
 
 
 All the instructions have been moved to the integrated help & manual! You can access the new User Manual from Info menu and press H for the integrated help when mouse pointer is over something
